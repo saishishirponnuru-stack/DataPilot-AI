@@ -46,7 +46,7 @@ This guarantees that `ResearchAgent` and `ReportAgent` only cite numbers that ac
 Running the pipeline end-to-end on `datasets/sample_churn_revenue.csv` (500 rows, 8 columns) in local mode produced:
 - **Data Quality Score**: `98.88/100` (flagged missing values in `total_charges` [5], `contract_type` [2], and `usage_score` [3], plus IQR outliers in `tenure_months`, `monthly_charges`, `total_charges`, and `support_tickets`)
 - **Best Model**: `RandomForestClassifier`
-- **F1 / ROC-AUC**: `0.3478 / 0.6962`
+- **F1 / ROC-AUC**: `0.3478 / 0.6962` *(note: the modest F1 reflects class imbalance and synthetic noise in the 500-row sample, while ROC-AUC of 0.6962 shows the model still ranks high-risk customers well above random)*
 - **Monthly Revenue at Risk (Test Set)**: `$2,109.51/month`
 
 ---
