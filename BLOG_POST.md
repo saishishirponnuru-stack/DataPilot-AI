@@ -53,5 +53,5 @@ Running the pipeline end-to-end on `datasets/sample_churn_revenue.csv` (500 rows
 
 ## Links
 
-- **GitHub Repository**: `https://github.com/saishishirponnuru-stack/DataPilot-AI`
-- **Agent Skill**: `skills/datapilot-agent/SKILL.md`
+- **GitHub Repository**: https://github.com/saishishirponnuru-stack/DataPilot-AI
+- **Agent Skill**: https://github.com/saishishirponnuru-stack/DataPilot-AI/blob/main/skills/datapilot-agent/SKILL.md
